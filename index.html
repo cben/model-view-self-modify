@@ -43,35 +43,34 @@
   }
 </style>
 
-<link rel="stylesheet" href="/node_modules/@observablehq/inspector/dist/inspector.css" />
+<link rel="stylesheet" href="node_modules/@observablehq/inspector/dist/inspector.css" />
 
 <script type="importmap">
   {
     "imports": {
-      "codemirror": "/node_modules/codemirror/dist/index.js",
-      "@codemirror/autocomplete": "/node_modules/@codemirror/autocomplete/dist/index.js",
-      "@codemirror/commands": "/node_modules/@codemirror/commands/dist/index.js",
-      "@codemirror/language": "/node_modules/@codemirror/language/dist/index.js",
-      "@codemirror/lang-javascript": "/node_modules/@codemirror/lang-javascript/dist/index.js",
-      "@codemirror/lint": "/node_modules/@codemirror/lint/dist/index.js",
-      "@codemirror/search": "/node_modules/@codemirror/search/dist/index.js",
-      "@codemirror/state": "/node_modules/@codemirror/state/dist/index.js",
-      "@codemirror/streamparser": "/node_modules/@codemirror/streamparser/dist/index.js",
-      "@codemirror/view": "/node_modules/@codemirror/view/dist/index.js",
-      "@lezer/common": "/node_modules/@lezer/common/dist/index.js",
-      "@lezer/highlight": "/node_modules/@lezer/highlight/dist/index.js",
-      "@lezer/javascript": "/node_modules/@lezer/javascript/dist/index.js",
-      "@lezer/lr": "/node_modules/@lezer/lr/dist/index.js",
-      "@marijn/find-cluster-break": "/node_modules/@marijn/find-cluster-break/src/index.js",
-      "@observablehq/inspector": "/node_modules/@observablehq/inspector/src/index.js",
-      "htm": "/node_modules/htm/dist/htm.mjs",
-      "preact": "/node_modules/preact/dist/preact.mjs",
-      "preact/hooks": "/node_modules/preact/hooks/dist/hooks.mjs",
-      "rand-seed": "/node_modules/rand-seed/dist/es/index.js",
-      "isoformat": "/node_modules/isoformat/src/index.js",
-      "style-mod": "/node_modules/style-mod/src/style-mod.js",
-      "w3c-keyname": "/node_modules/w3c-keyname/index.js",
-      "crelt": "/node_modules/crelt/index.js"
+      "codemirror": "./node_modules/codemirror/dist/index.js",
+      "@codemirror/autocomplete": "./node_modules/@codemirror/autocomplete/dist/index.js",
+      "@codemirror/commands": "./node_modules/@codemirror/commands/dist/index.js",
+      "@codemirror/language": "./node_modules/@codemirror/language/dist/index.js",
+      "@codemirror/lang-javascript": "./node_modules/@codemirror/lang-javascript/dist/index.js",
+      "@codemirror/lint": "./node_modules/@codemirror/lint/dist/index.js",
+      "@codemirror/search": "./node_modules/@codemirror/search/dist/index.js",
+      "@codemirror/state": "./node_modules/@codemirror/state/dist/index.js",
+      "@codemirror/streamparser": "./node_modules/@codemirror/streamparser/dist/index.js",
+      "@codemirror/view": "./node_modules/@codemirror/view/dist/index.js",
+      "@lezer/common": "./node_modules/@lezer/common/dist/index.js",
+      "@lezer/highlight": "./node_modules/@lezer/highlight/dist/index.js",
+      "@lezer/javascript": "./node_modules/@lezer/javascript/dist/index.js",
+      "@lezer/lr": "./node_modules/@lezer/lr/dist/index.js",
+      "@marijn/find-cluster-break": "./node_modules/@marijn/find-cluster-break/src/index.js",
+      "@observablehq/inspector": "./node_modules/@observablehq/inspector/src/index.js",
+      "htm": "./node_modules/htm/dist/htm.mjs",
+      "preact": "./node_modules/preact/dist/preact.mjs",
+      "preact/hooks": "./node_modules/preact/hooks/dist/hooks.mjs",
+      "isoformat": "./node_modules/isoformat/src/index.js",
+      "style-mod": "./node_modules/style-mod/src/style-mod.js",
+      "w3c-keyname": "./node_modules/w3c-keyname/index.js",
+      "crelt": "./node_modules/crelt/index.js"
     }
   }
 </script>
@@ -98,12 +97,12 @@
   window.Component = Component
   window.Inspector = Inspector
   // TODO: this does hashed seeding, no getState/setState.
-  import Rand, { PRNG } from 'rand-seed'
+  import Rand, { PRNG } from './node_modules/rand-seed/dist/es/index.js'
   window.Rand = Rand
   // import Srand from 'seeded-rand'
   // window.Srand = Srand
   // TODO: https://stackoverflow.com/questions/47978809/how-to-dynamically-execute-eval-javascript-code-that-contains-an-es6-module-re
-  import _ from '/node_modules/lodash-es/lodash.js'
+  import _ from './node_modules/lodash-es/lodash.js'
   window._ = _
   window.RegExpCursor = RegExpCursor
 
