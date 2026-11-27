@@ -1,14 +1,9 @@
-<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-<script src="https://unpkg.com/mermaid@11.9.0/dist/mermaid.min.js"></script>
+<script src="/node_modules/marked/lib/marked.umd.js"></script>
 <script>
-  mermaid.initialize({ startOnLoad: false })
-  
   fetch('README.md')
     .then(response => response.text())
     .then(markdown => {
       document.body.innerHTML = marked.parse(markdown)
-
-      mermaid.run({ querySelector: '.mermaid, .language-mermaid' })
     })
 </script>
 

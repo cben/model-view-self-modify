@@ -1,11 +1,9 @@
 <!DOCTYPE html>
-<script src="https://cdn.jsdelivr.net/npm/marked@18.0.2/lib/marked.umd.min.js"></script>
+<script src="/substrates-2026/node_modules/marked/lib/marked.umd.js"></script>
 <!-- script src="https://cdn.jsdelivr.net/npm/marked-footnote@1.4.0/dist/index.umd.min.js"></script -->
-<script src="https://cdn.jsdelivr.net/npm/@fsegurai/marked-extended-footnote@17.0.0/dist/index.umd.js"></script>
-<link href=" https://cdn.jsdelivr.net/npm/@fsegurai/marked-extended-footnote@17.0.0/dist/styles/footnote.min.css" rel="stylesheet">
-<script src="https://unpkg.com/mermaid@11.9.0/dist/mermaid.min.js"></script>
+<script src="/substrates-2026/node_modules/@fsegurai/marked-extended-footnote/dist/index.umd.js"></script>
+<link  href="/substrates-2026/node_modules/@fsegurai/marked-extended-footnote/dist/styles/footnote.css" rel="stylesheet">
 <script>
-  mermaid.initialize({ startOnLoad: false })
   console.log(markedExtendedFootnote)
   fetch('substrates-2026/README.md')
     .then(response => response.text())
@@ -17,8 +15,6 @@
           description: 'References',
         }))
         .parse(markdown)
-
-      mermaid.run({ querySelector: '.mermaid, .language-mermaid' })
     })
 </script>
 
