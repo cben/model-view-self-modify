@@ -1,17 +1,18 @@
-> This is version I presented at [Substrates 2026](https://2026.programming-conference.org/home/substrates-2026#program) workshop, plus some updates per reviewer feedback, especially sections 9–10.
+> This is version I presented at [Substrates 2026](https://software-substrates.github.io/proceedings/2026/) workshop, plus some updates per [reviewer feedback](https://software-substrates.github.io/proceedings/2026/reviews/Paper%209%20-%20reviews.html), especially sections 9–10.
 >
-> Best viewed with interactive iframes, online (https://cben.github.io/model-view-self-modify/substrates-2026.html) or locally:
+> Best viewed with interactive iframes, online (https://model-view-self-modify.netlify.app/substrates-2026.html OR https://cben.github.io/model-view-self-modify/substrates-2026.html) or locally:
 > ```
 > git clone https://github.com/cben/model-view-self-modify
 > cd model-view-self-modify
 > git checkout substrates-2026
-> python3 -m http.server  # or any other static server
+> npm start  # or any other static server
+> # Open http://127.0.0.1:8000/substrates-2026.html
 > ```
 
 # what: Model |> View |> Self-Modify architecture
 
 Representing user actions as source code modification is an under-explored approach to state management.  
-In the current naive form the idea is roughly **language-agnostic** I built a JavaScript live coding environment to play with it.  (But extending it would depend more, see sections 9—11.)  
+In the current naive form the idea is roughly **language-agnostic**. I built a JavaScript live coding environment to play with it.  (But extending it would depend more, see sections 9—11.)  
 Here is a minimal example (https://cben.github.io/model-view-self-modify/substrates-2026/editor.html?load=counter.js):
 
 <iframe src="substrates-2026/editor.html?load=counter.js" width=1400 height=620></iframe>
@@ -173,7 +174,7 @@ However, **Excel**'s surface layer is unidirectional dataflow (barring cycles [^
 
    - [ ] TODO BUG: if you see `cmView is not defined`, edit the left side in any way
 
-   <iframe src="substrates-2026/editor.html?load=tetris.js" width=1300 height=700></iframe>
+   <iframe src="substrates-2026/editor.html?load=tetris.js" width=1300 height=750></iframe>
 
 2. Scroll both sides to bottom to see tetris game. Click source line opening "TIME TRAVEL" comment and try moving it up and down.  
 

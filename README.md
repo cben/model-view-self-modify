@@ -1,6 +1,6 @@
 > This README is better viewed online (https://model-view-self-modify.netlify.app/README.html) with interactive iframes, than on [github](https://github.com/cben/model-view-self-modify).
 >
-> You can also `git clone https://github.com/cben/model-view-self-modify` and serve locally by e.g. `python3 -m http.server` though current implementation won't load offline (I used CDNs).
+> You can also `git clone https://github.com/cben/model-view-self-modify` and serve locally by `npm start`.
 
 # what: Model |> View |> Self-Modify architecture
 
@@ -52,8 +52,9 @@ Our languages encourage us to store user's work in runtime data structures (list
 but when process dies or code changes, we discover developer's work was durable,
 but user's work is lost — and we need a whole other toolbag (file I/O, serialization, pointer swizzling, networked storage APIs, databases, ORMs...) to tackle that 🤕.
 
-<img alt="diagram of user data being ephemeral by default, needing extra save/load code" src="2nd-class-user-work.svg" width="600">
-- TODO: redraw building on [Joshue Horowitz's visual language](https://joshuahhh.com/dims-of-feedback/)
+<img alt="diagram of user data being ephemeral by default, needing extra save/load code" src="2nd-class-user-work.svg" width="600" />
+
+- TODO: redraw building on [Joshua Horowitz's visual language](https://joshuahhh.com/dims-of-feedback/)
 
 That creates perverse incentive against fine-grained mixing of software use & modification/automation.  
 Even as experienced programmer running 100% open source OS, I'd rather keep my exact state as a user than use my superpowers if that means restarting the process!  The contexts where I do mix them, routinely & fearlessly, are: (1) browser devtools to tweak layout/styling — even if those tweaks won't persist (2) shell prompt, where use is always already textual — and code is frequently disposable (yet retrievable from shell history).

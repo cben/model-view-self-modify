@@ -11,6 +11,13 @@
     "lodash": "^4.18.1",
     "lodash-es": "^4.18.1",
     "preact": "^11.1.1",
-    "rand-seed": "^3.0.0"
+    "rand-seed": "^3.0.0",
+    "marked": "^18.2.1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "scripts": {
+    "start": "http-server -c-1 --port=8000"
   }
 }
