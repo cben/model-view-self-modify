@@ -6,7 +6,7 @@
 
 Representing user actions as source code modification is an under-explored approach to state management. I built a JS live coding environment to play with it. Here is a minimal example (https://model-view-self-modify.netlify.app/?load=counter.js):
 
-<iframe src="index.html?load=counter.js" width=1400 height=450></iframe>
+<iframe src="index.html?load=counter.js" width=1400 height=500></iframe>
 
 1. Try clicking [increment] [decrement].  User actions `WRITE(...)` computation steps into the source, which is immediately re-run and UI is updated.
    (I'm using UPPERCASE names for source-handling helpers)
