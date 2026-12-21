@@ -561,4 +561,8 @@
   } else {
     render(html`<${EditEvalRenderLoop} initialCode=${code} localStorageId=${localStorageId} />`, document.body)
   }
+
+  document.getElementById('loading').remove()
 </script>
+
+<p id="loading">Loading...</p>
